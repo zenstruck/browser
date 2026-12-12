@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## [v1.16.0](https://github.com/zenstruck/browser/releases/tag/v1.16.0)
+
+December 12th, 2026 - [v1.15.0...v1.16.0](https://github.com/zenstruck/browser/compare/v1.15.0...v1.16.0)
+
+* b61ce52 feat: add HTML and API browsers (#233) by @kbond
+
 ## [v1.15.0](https://github.com/zenstruck/browser/releases/tag/v1.15.0)
 
 November 26th, 2026 - [v1.14.0...v1.15.0](https://github.com/zenstruck/browser/compare/v1.14.0...v1.15.0)
